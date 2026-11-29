@@ -101,8 +101,7 @@ function AboutPage() {
         and their relationships, how sex workers organize and advocate for their rights, including
         through collective and unionizing efforts, and how this labor is discussed in online
         spaces. I'm also interested in how content moderation on platforms such as OnlyFans and
-        Patreon shapes creators' work. For more insight into my ongoing and past research
-        projects, go to <a href="research.html">Research</a>.
+        Patreon shapes creators' work.
       </p>
 
       <p className="contact-note">You can contact me via <a href="https://www.linkedin.com/in/elizabethfrench1/">LinkedIn</a> or email at efrench6 [at] gatech [dot] edu.</p>
@@ -282,14 +281,14 @@ function ResumePage() {
         <div className="resume-entry">
           <strong>Elizabeth French</strong>, Catherine Wieczorek, Yuting Peng,
           Sylvia Janicki, and Shaowen Bardzell.
-          "Hit Me Hard and Soft: Sexuality, Selfhood, and Platform Power on
-          OnlyFans." Manuscript in preparation for the
+          Hit Me Hard and Soft: Sexuality, Selfhood, and Platform Power on
+          OnlyFans. Manuscript in preparation for the
           <em> Proceedings of the ACM on Human-Computer Interaction.</em>
         </div>
 
         <div className="resume-entry">
           <strong>Elizabeth French</strong>, Catherine Wieczorek, and Shaowen
-          Bardzell. "An Archival Look at Digital Sex Work." Pictorial in
+          Bardzell. An Archival Look at Digital Sex Work. Pictorial in
           preparation for the
           <em> Proceedings of the ACM Designing Interactive Systems
           Conference (DIS) 2027.</em>
@@ -299,8 +298,8 @@ function ResumePage() {
           Yuting Peng, <strong>Elizabeth H. French</strong>, Catherine
           Wieczorek, Emily M. Ray, Sasha E. Knowlton, Qiao Jin, Yawen Guo,
           and Franklin Mingzhe Li.
-          "Expressed Needs and Peer Support Before Breast Cancer Diagnosis
-          and Treatment on Reddit: Content Analysis." Manuscript under review
+          Expressed Needs and Peer Support Before Breast Cancer Diagnosis
+          and Treatment on Reddit: Content Analysis. Manuscript under review
           at the <em>Journal of Medical Internet Research (JMIR).</em>{" "}
           <a href="https://preprints.jmir.org/preprint/117217" target="_blank"
              rel="noreferrer">Preprint</a>.
@@ -309,8 +308,8 @@ function ResumePage() {
         <div className="resume-entry">
           Yuting Peng, Catherine Wieczorek, <strong>Elizabeth French</strong>,
           Carly X. Yin, Xinwei Xu, and Shaowen Bardzell.
-          "Ordinary Tools, Organized Care: Bounded Mutuality in Eating-Disorder
-          Mutual Aid." Manuscript conditionally accepted at the
+          Ordinary Tools, Organized Care: Bounded Mutuality in Eating-Disorder
+          Mutual Aid. Manuscript conditionally accepted at the
           <em> ACM Conference on Human Factors in Computing Systems (CHI)
           2027.</em>
         </div>
@@ -321,11 +320,10 @@ function ResumePage() {
 
         <div className="resume-entry">
           <strong>Elizabeth French</strong> (presenter), Catherine Wieczorek,
-          Yuting Peng, and Shaowen Bardzell.
-          "Hit Me Hard and Soft: Sexuality, Selfhood, and Platform Power on
-          OnlyFans." Panel: Reworking TechnoPower: Everyday Digital Practices
-          in Marginalized Worlds, Annual Meeting of the Society for Social
-          Studies of Science (4S), Toronto, Canada, October 2026.
+          Yuting Peng, and Shaowen Bardzell. Hit Me Hard and Soft: Sexuality, 
+          Selfhood, and Platform Power on OnlyFans. Panel: Reworking TechnoPower: Everyday Digital Practices
+          in Marginalized Worlds, The 50th Anniversary for the Annual Meeting of the Society for Social
+          Studies of Science (4S), Toronto, Ontario, Canada, October 2026.
         </div>
       </section>
       
