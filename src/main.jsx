@@ -307,7 +307,7 @@ function ResumePage() {
           Yuting Peng, Catherine Wieczorek, <strong>Elizabeth French</strong>,
           Carly X. Yin, Xinwei Xu, and Shaowen Bardzell.
           Ordinary Tools, Organized Care: Bounded Mutuality in Eating-Disorder
-          Mutual Aid. Manuscript conditionally accepted at the
+          Mutual Aid. Manuscript under review at the
           <em> ACM Conference on Human Factors in Computing Systems (CHI)
           2027.</em>
         </div>
