@@ -271,6 +271,7 @@ function ExperiencePage() {
 
 function ResumePage() {
   return (
+    <>
 
     <a className="resume-link" href={resumeUrl} target="_blank" rel="noreferrer">
         View my current resume (updated December 2026)
@@ -331,6 +332,7 @@ function ResumePage() {
       </section>
       
     </div>
+    </>
   );
 }
 
