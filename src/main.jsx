@@ -326,7 +326,7 @@ function ResumePage() {
       </section>
       
       <a className="resume-link" href={resumeUrl} target="_blank" rel="noreferrer">
-        View my current resume (updated November 2026)
+        View my current resume (updated December 2026)
       </a>
       
     </div>
