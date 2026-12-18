@@ -17,6 +17,7 @@ const navigation = [
 ];
 
 const news = [
+  { date: 'December 2026', text: "Paper accepted to CHI 2027 🎉" },
   {
     date: 'October 2026',
     text: (
