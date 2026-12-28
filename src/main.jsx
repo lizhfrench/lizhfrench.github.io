@@ -279,6 +279,20 @@ function ResumePage() {
       </a>
 
     <div>
+
+      <section className="resume-section">
+        <h2>Publications</h2>
+
+        <div className="resume-entry">
+          Yuting Peng, Catherine Wieczorek, <strong>Elizabeth French</strong>,
+          Carly X. Yin, Xinwei Xu, and Shaowen Bardzell.
+          Ordinary Tools, Organized Care: Bounded Mutuality in Eating-Disorder
+          Mutual Aid. In the
+          <em> ACM Conference on Human Factors in Computing Systems (CHI)
+          2027</em>, forthcoming.
+        </div>
+      </section>
+
       
       <section className="resume-section">
         <h2>Manuscripts</h2>
@@ -308,15 +322,6 @@ function ResumePage() {
           at the <em>Journal of Medical Internet Research (JMIR).</em>{" "}
           <a href="https://preprints.jmir.org/preprint/117217" target="_blank"
              rel="noreferrer">Preprint</a>.
-        </div>
-
-        <div className="resume-entry">
-          Yuting Peng, Catherine Wieczorek, <strong>Elizabeth French</strong>,
-          Carly X. Yin, Xinwei Xu, and Shaowen Bardzell.
-          Ordinary Tools, Organized Care: Bounded Mutuality in Eating-Disorder
-          Mutual Aid. Manuscript under review at the
-          <em> ACM Conference on Human Factors in Computing Systems (CHI)
-          2027.</em>
         </div>
       </section>
 
