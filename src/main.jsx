@@ -105,10 +105,9 @@ function AboutPage() {
         Patreon shapes creators' work.
       </p>
 
-      <p className="contact-note">You can contact me via <a href="https://www.linkedin.com/in/elizabethfrench1/">LinkedIn</a> or email at efrench6 [at] gatech [dot] edu.</p>
+      <p className="contact-note">You can contact me via <a href="https://www.linkedin.com/in/elizabethfrench1/">LinkedIn</a> or email at efrench6 [at] gatech [dot] edu.
+       View my ORCID <a href="https://orcid.org/0009-0000-3706-9149">here.</a></p>
       
-      <p className="contact-note">View my ORCID <a href="https://orcid.org/0009-0000-3706-9149">here.</a></p>
-
       <section className="news-section" aria-labelledby="recent-news">
         <div className="news-header">
           <h2 id="recent-news">Updates</h2>
